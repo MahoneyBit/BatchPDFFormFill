@@ -1,0 +1,29 @@
+﻿<Window x:Class="BatchPDFFormComplete.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BatchPDFFormComplete"
+        mc:Ignorable="d"
+        Title="Batch Form Complete" Height="200" Width="450">
+    <StackPanel Orientation="Vertical">
+        <TextBlock TextWrapping="Wrap" HorizontalAlignment="Center" FontSize="28" Text="Batch Form Complete"/>
+        <StackPanel Orientation="Horizontal" Margin="5">
+            <Button Margin="5" Click="FolderSelect_Click">Select Folder</Button>
+            <TextBox Width="300" VerticalContentAlignment="Center" Name="formDirectory" IsReadOnly="True"></TextBox>
+        </StackPanel>
+        <Button Margin="5 0" Click="Complete_Click">Complete Forms</Button>
+        <StackPanel Orientation="Horizontal" Margin="5">
+            <StackPanel Orientation="Vertical" Margin="5">
+                <TextBlock>YAML Files Found</TextBlock>
+                <TextBlock>Files Succesfully Processed</TextBlock>
+                <TextBlock>Forms Created</TextBlock>
+            </StackPanel>
+            <StackPanel Orientation="Vertical" Margin="5">
+                <TextBlock Name="filesFound">--</TextBlock>
+                <TextBlock Name="filesRead">--</TextBlock>
+                <TextBlock Name="filesCreated">--</TextBlock>
+            </StackPanel>
+        </StackPanel>
+    </StackPanel>
+</Window>
